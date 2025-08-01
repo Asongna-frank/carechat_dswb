@@ -1,0 +1,40 @@
+# Core FastAPI Framework
+fastapi
+uvicorn
+python-multipart
+
+# Database
+sqlalchemy
+psycopg2-binary
+alembic
+
+# Authentication & Security
+bcrypt
+passlib
+pyjwt
+python-jose
+
+# Google AI (Gemini)
+google-generativeai
+
+# Groq AI
+groq
+
+# RAG System Dependencies
+sentence-transformers
+faiss-cpu
+pandas
+numpy
+scikit-learn
+
+# Environment & Configuration
+python-dotenv
+pydantic
+pydantic-settings
+
+# HTTP Client
+httpx
+requests
+
+# Email Validation
+email-validator
